@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Menu & Flavours — ScoopStudio</title><meta name="description" content="ScoopStudio small-batch ice cream parlour — flavours, sundaes, shakes, pints and parties.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="menu">
+
+<section class="block"><div class="wrap">
+<span class="eyebrow">Today’s case</span><h1 style="font-size:clamp(2rem,4vw,3rem)">Menu &amp; flavours</h1>
+<p class="lead">Scoops, sundaes, shakes and take-home pints. Filter by craving, diet or budget — then add straight to your order.</p>
+<div class="toolbar">
+<input type="search" id="menuSearch" placeholder="Search flavours, notes, cravings…">
+<select id="dietSel"><option value="all">All diets</option><option value="vegan">Vegan</option><option value="gluten-free">Gluten-free</option><option value="dairy-free">Dairy-free</option></select>
+<select id="sortSel"><option value="popular">Most popular</option><option value="rating">Highest rated</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="kcal">Lightest first</option></select>
+<label class="small muted">Max price <input type="range" id="priceRange" min="4" max="45" value="45" step="1"> <b id="priceLabel">Up to $45.00</b></label>
+</div>
+<div class="row between" style="margin-bottom:20px"><div class="chips" id="catChips"></div><span class="muted small" id="menuCount"></span></div>
+<div class="grid g4" id="menuGrid"></div>
+<div class="banner" style="margin-top:44px"><div><h2>Can’t decide?</h2><p style="margin:0">Stack up to three scoops with sauces and crunch in the Sundae Builder.</p></div><a class="btn ghost" href="builder.html">Open the builder</a></div>
+</div></section>
+<script src="app.js"></script></body></html>

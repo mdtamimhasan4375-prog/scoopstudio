@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flavour — ScoopStudio</title><meta name="description" content="ScoopStudio small-batch ice cream parlour — flavours, sundaes, shakes, pints and parties.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="product">
+
+<section class="block"><div class="wrap"><p class="small muted"><a href="menu.html">← Back to menu</a></p>
+<div class="grid g2" style="gap:44px;align-items:start">
+<div class="hero-img" style="transform:none"><img id="pImg" alt="" style="height:520px"></div>
+<div><h1 id="pName" style="font-size:clamp(2rem,4vw,3rem)"></h1><div id="pMeta"></div>
+<p class="lead" id="pDesc"></p><p><b>Tasting notes:</b> <span class="muted" id="pNotes"></span></p>
+<h3 style="margin-top:26px">Size</h3><div class="pill-opt" id="sizeOpts"></div>
+<h3 style="margin-top:24px">Make it yours</h3><div class="pill-opt" id="topOpts"></div>
+<div class="row" style="margin-top:28px;flex-wrap:wrap"><span class="qty" style="padding:8px 14px"><button id="qtyMinus">−</button><b id="qtyVal">1</b><button id="qtyPlus">+</button></span>
+<button class="btn" id="pAdd">Add to order · <span id="pPrice"></span></button>
+<button class="btn ghost" id="pFav">♡ Save to favourites</button></div>
+<p class="small muted" id="pDetail" style="margin-top:12px"></p>
+<div class="panel" style="margin-top:22px"><b>Good to know</b><p class="muted small" style="margin:6px 0 0">Churned this morning. Pickup in 15 minutes at any parlour, or delivery in insulated boxes within 5 miles — free over $25. Full allergen guide on the <a href="policies.html" style="color:var(--pink);font-weight:700">policies page</a>.</p></div>
+</div></div>
+<div class="sec-head" style="margin-top:60px"><h2>Pairs well with</h2></div>
+<div class="grid g3" id="relGrid"></div>
+</div></section>
+<script src="app.js"></script></body></html>

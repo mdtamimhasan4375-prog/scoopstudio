@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parties & Catering — ScoopStudio</title><meta name="description" content="ScoopStudio small-batch ice cream parlour — flavours, sundaes, shakes, pints and parties.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="parties">
+
+<section class="block"><div class="wrap">
+<span class="eyebrow">Parties &amp; catering</span><h1 style="font-size:clamp(2rem,4vw,3rem)">We bring the parlour to you</h1>
+<p class="lead">Weddings, birthdays, office treats and school fairs — the vintage cart, a sundae bar, or the whole Old Town parlour. Tell us the date and we handle the scooping.</p>
+<div class="grid g3" id="pkgGrid" style="margin:32px 0"></div>
+<div class="grid g2" style="gap:36px;align-items:start">
+<form class="panel" id="partyForm" novalidate><h2 style="font-size:1.5rem">Request your date</h2>
+<div class="field"><label for="partyName">Your name</label><input id="partyName" autocomplete="name"><p class="err" id="eName">Please tell us your name.</p></div>
+<div class="field"><label for="partyEmail">Email</label><input id="partyEmail" type="email" autocomplete="email"><p class="err" id="eEmail">Please enter a valid email.</p></div>
+<div class="grid g2"><div class="field"><label for="partyDate">Party date</label><input id="partyDate" type="date"><p class="err" id="eDate">Please pick a date.</p></div>
+<div class="field"><label for="guests">Guests</label><input id="guests" type="number" min="1" value="40"><p class="err" id="eGuests"></p></div></div>
+<label class="row" style="margin-bottom:16px"><input type="checkbox" id="cakeAdd"> Add a celebration ice cream cake (+$42, serves 10–12)</label>
+<div class="field"><label for="partyNotes">Anything we should know?</label><textarea id="partyNotes" rows="3" placeholder="Venue, theme, allergies, favourite flavours…"></textarea></div>
+<button class="btn" type="submit" style="width:100%">Send party request</button>
+<div class="panel" id="partyDone" style="display:none;margin-top:18px;background:var(--cream)"></div></form>
+<div><div class="hero-img" style="transform:rotate(1.5deg)"><img src="images/4146877.jpg" alt="Celebration ice cream cake" style="height:340px"></div>
+<div class="panel" style="margin-top:24px;text-align:center"><span class="muted">Estimated total</span>
+<div class="price" style="font-size:2.4rem" id="estimate">$0.00</div><p class="muted small" id="perGuest"></p>
+<p class="small muted">25% deposit secures your date · Free reschedule up to 7 days before · First party? Code <b>PARTY25</b> saves 25%.</p></div>
+<div class="panel" style="margin-top:20px"><div class="review-stars">★★★★★</div>
+<p>“The sundae bar was the most photographed thing at our wedding — after us, barely.”</p><b>Priya &amp; Tom</b></div>
+</div></div></div></section>
+<script src="app.js"></script></body></html>

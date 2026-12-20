@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reset Password — ScoopStudio</title><meta name="description" content="ScoopStudio small-batch ice cream parlour — flavours, sundaes, shakes, pints and parties.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="forgot">
+
+<section><div class="wrap"><div class="auth-wrap panel">
+<div style="text-align:center;font-size:2.6rem">🔑</div><h1 style="font-size:2rem;text-align:center">Reset your password</h1>
+<p class="muted" style="text-align:center">Enter your account email and we will send a 6-digit code.</p>
+<form id="forgotForm" novalidate>
+<div class="field"><label for="fpEmail">Email</label><input id="fpEmail" type="email" autocomplete="email"><p class="err" id="eFp">Please enter a valid email.</p></div>
+<button class="btn" type="submit" style="width:100%">Send reset code</button></form>
+<div id="resetBox" style="display:none;margin-top:22px">
+<p class="small" id="resetHint"></p>
+<form id="resetForm" novalidate>
+<div class="field"><label for="fpCode">6-digit code</label><input id="fpCode" inputmode="numeric" maxlength="6"><p class="err" id="eFpCode">That code does not match.</p></div>
+<div class="field"><label for="fpPw">New password</label><input id="fpPw" type="password" autocomplete="new-password"><p class="err" id="eFpPw">At least 8 characters, please.</p></div>
+<button class="btn choc" type="submit" style="width:100%">Set new password</button></form></div>
+<p class="small" style="text-align:center;margin-top:16px"><a href="login.html" style="color:var(--pink);font-weight:700">Back to sign in</a></p>
+</div></div></section>
+<script src="app.js"></script></body></html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Create Account — ScoopStudio</title><meta name="description" content="ScoopStudio small-batch ice cream parlour — flavours, sundaes, shakes, pints and parties.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="signup">
+
+<section><div class="wrap"><div class="auth-wrap panel">
+<div style="text-align:center;font-size:2.6rem">🍨</div><h1 style="font-size:2rem;text-align:center">Join Scoop Club</h1>
+<p class="muted" style="text-align:center">Stamps toward free scoops, saved sundae creations and first taste of seasonal drops.</p>
+<form id="signupForm" novalidate>
+<div class="field"><label for="suName">Full name</label><input id="suName" autocomplete="name"><p class="err" id="eSuName">Please enter your name.</p></div>
+<div class="field"><label for="suEmail">Email</label><input id="suEmail" type="email" autocomplete="email"><p class="err" id="eSuEmail">Please enter a valid email.</p></div>
+<div class="field"><label for="suPw">Password</label><input id="suPw" type="password" autocomplete="new-password"><p class="err" id="eSuPw">At least 8 characters, please.</p></div>
+<div class="field"><label for="suPw2">Confirm password</label><input id="suPw2" type="password" autocomplete="new-password"><p class="err" id="eSuPw2">Passwords do not match.</p></div>
+<button class="btn" type="submit" style="width:100%">Create my account</button></form>
+<p class="small muted" style="text-align:center;margin-top:14px">Your password is hashed in your browser and never sent anywhere.</p>
+<p class="small" style="text-align:center">Already a member? <a href="login.html" style="color:var(--pink);font-weight:700">Sign in</a></p>
+</div></div></section>
+<script src="app.js"></script></body></html>

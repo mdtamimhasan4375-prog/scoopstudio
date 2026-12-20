@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Small-Batch Ice Cream Parlour — ScoopStudio</title><meta name="description" content="ScoopStudio small-batch ice cream parlour — flavours, sundaes, shakes, pints and parties.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="home">
+
+<section class="hero"><div class="wrap hero-grid">
+ <div><span class="eyebrow">★ 4.9 from 6,200+ reviews · Churned fresh daily</span>
+ <h1>Ice cream worth <em>queuing</em> for.</h1>
+ <p class="lead">Twenty-four small-batch flavours churned every morning in Old Town — roasted strawberries, Bronte pistachio, Alphonso mango — scooped into warm waffle cones or stacked into sundaes you design yourself.</p>
+ <div class="hero-cta"><a class="btn" href="menu.html">See today’s flavours</a><a class="btn ghost" href="builder.html">Build a sundae</a></div>
+ <div class="stats"><div><b>24</b><span>flavours &amp; treats</span></div><div><b>4</b><span>parlours</span></div><div><b>2016</b><span>scooping since</span></div><div><b>10th</b><span>scoop free</span></div></div>
+ <p style="margin-top:26px" id="flavourDots"></p><p class="small muted">Tap a scoop to meet the flavour.</p></div>
+ <div style="position:relative"><div class="hero-img"><img src="images/7761650.jpg" alt="Two scoops in a waffle cone at ScoopStudio"></div>
+ <div class="float-card" style="bottom:26px;left:-14px">🍦 First order? <span style="color:var(--pink)">20% off</span> · FIRSTSCOOP</div></div>
+</div></section>
+<section class="block"><div class="wrap">
+ <div class="sec-head"><div><span class="eyebrow">The case favourites</span><h2>Most-loved this week</h2></div>
+ <p>Ranked by real orders across our four parlours. Every scoop can be doubled, stacked or turned into a sundae.</p></div>
+ <div class="grid g4" id="bestGrid"></div></div></section>
+<section class="block" style="background:var(--cream)"><div class="wrap">
+ <div class="sec-head"><div><span class="eyebrow">Seasonal drop</span><h2>Summer refresh, just churned</h2></div>
+ <a class="btn choc" href="menu.html">Full menu</a></div>
+ <div class="grid g4" id="seasonGrid"></div></div></section>
+<section class="block"><div class="wrap"><div class="grid g2" style="align-items:center;gap:44px">
+ <div><span class="eyebrow">The Studio way</span><h2>Small batches. Big flavour. No shortcuts.</h2>
+ <p class="muted">We roast our own strawberries, stone-grind Sicilian pistachios and steep real mint leaves overnight. Milk comes from one Jersey herd 40 miles away; fruit arrives at dawn and is churned by nine. When a flavour sells out, it is gone until tomorrow’s batch — that is the deal.</p>
+ <div class="grid g2" style="margin-top:22px">
+  <div class="kpi"><b>9am</b><span class="muted">first batch churned daily</span></div>
+  <div class="kpi"><b>0</b><span class="muted">artificial colours or flavours</span></div>
+  <div class="kpi"><b>6</b><span class="muted">vegan &amp; dairy-free options</span></div>
+  <div class="kpi"><b>48h</b><span class="muted">pint freshness window</span></div></div>
+ <p style="margin-top:24px"><a class="btn" href="about.html">Our story</a> <a class="btn ghost" href="locations.html">Find a parlour</a></p></div>
+ <div class="hero-img" style="transform:rotate(-2deg)"><img src="images/5108030.jpg" alt="Scooping ice cream at the ScoopStudio counter" style="height:460px"></div>
+</div></div></section>
+<section class="block"><div class="wrap"><div class="banner">
+ <div><h2>Parties, weddings &amp; office treats</h2><p style="margin:0;max-width:520px">The vintage scoop cart, a full sundae bar or the whole parlour to yourselves — from $8.50 per guest.</p></div>
+ <a class="btn ghost" href="parties.html">Plan a party</a></div></div></section>
+<section class="block"><div class="wrap"><div class="grid g3">
+ <div class="panel"><div class="review-stars">★★★★★</div><p>“The pistachio tastes like Sicily. I plan my Saturdays around the Old Town queue now.”</p><b>Maya R.</b> <span class="muted">· Old Town regular</span></div>
+ <div class="panel"><div class="review-stars">★★★★★</div><p>“Built a triple stack with hot fudge in the Sundae Builder and it arrived exactly as designed. Dangerous.”</p><b>Daniel K.</b> <span class="muted">· University</span></div>
+ <div class="panel"><div class="review-stars">★★★★★</div><p>“Their sundae bar made our wedding. Guests are still talking about the salted caramel.”</p><b>Priya &amp; Tom</b> <span class="muted">· Married June</span></div>
+</div>
+<div class="panel" style="margin-top:26px;text-align:center"><h2>First Scoop, first dibs</h2>
+<p class="muted">One email a week: new flavours, seasonal drops and members-only tastings. Plus 20% off your first order.</p>
+<form id="newsForm" style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;max-width:520px;margin:18px auto 0">
+<input id="newsEmail" type="email" placeholder="you@example.com" style="flex:1;min-width:220px;padding:13px 16px;border:1.5px solid var(--border);border-radius:99px;background:var(--bg);color:var(--ink);font:inherit">
+<button class="btn" type="submit">Join First Scoop</button></form>
+<p class="err" id="newsErr">Please enter a valid email address.</p></div>
+</div></section>
+<script src="app.js"></script></body></html>

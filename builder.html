@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sundae Builder — ScoopStudio</title><meta name="description" content="ScoopStudio small-batch ice cream parlour — flavours, sundaes, shakes, pints and parties.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="builder">
+
+<section class="block"><div class="wrap">
+<span class="eyebrow">The Sundae Builder</span><h1 style="font-size:clamp(2rem,4vw,3rem)">Stack it your way</h1>
+<p class="lead">Up to three scoops, your vessel, your sauces and crunch. Name your creation, save it, reorder it forever.</p>
+<div class="grid g2" style="gap:36px;align-items:start;margin-top:30px">
+<div class="panel" style="text-align:center;position:sticky;top:96px">
+<div id="buildPreview" style="min-height:340px;padding-top:10px"></div>
+<p id="buildSummary" class="muted"></p>
+<div class="row" style="justify-content:center;gap:22px"><span class="price" id="buildPrice">$0.00</span><span class="muted" id="buildKcal">0 kcal</span><span class="tag" id="scoopCount">0 / 3 scoops</span></div>
+<div class="field" style="text-align:left;margin-top:18px"><label for="buildName">Name your creation</label>
+<input id="buildName" placeholder="e.g. The Midnight Stack" maxlength="40"></div>
+<div class="row" style="justify-content:center;flex-wrap:wrap"><button class="btn" id="buildAdd">Add to order</button>
+<button class="btn ghost" id="buildSave">Save creation</button></div></div>
+<div>
+<h3>1 · Choose your scoops</h3><div class="pill-opt" id="scoopOpts" style="margin-bottom:28px"></div>
+<h3>2 · Pick a vessel</h3><div class="pill-opt" id="vesselOpts" style="margin-bottom:28px"></div>
+<h3>3 · Sauces &amp; crunch</h3><div class="pill-opt" id="extraOpts"></div>
+<div class="panel" style="margin-top:28px"><b>House rules</b><p class="muted small" style="margin:6px 0 0">Three scoops maximum — gravity is undefeated. Saved creations live in your dashboard and can be re-added in one tap. Every creation earns Scoop Club stamps like any other item.</p></div>
+</div></div></div></section>
+<script src="app.js"></script></body></html>

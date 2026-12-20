@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Dashboard — ScoopStudio</title><meta name="description" content="ScoopStudio small-batch ice cream parlour — flavours, sundaes, shakes, pints and parties.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="dashboard">
+
+<section class="block"><div class="wrap">
+<span class="eyebrow">Scoop Club</span>
+<div class="row between" style="flex-wrap:wrap"><div><h1 style="font-size:clamp(2rem,4vw,3rem);margin-bottom:2px" id="dashName"></h1>
+<p class="muted" id="dashEmail"></p></div><button class="btn ghost" id="logoutBtn">Sign out</button></div>
+<div class="grid g3" style="margin:26px 0">
+<div class="kpi"><b id="kpiOrders">0</b><span class="muted">orders placed</span></div>
+<div class="kpi"><b id="kpiSpent">$0.00</b><span class="muted">total enjoyed</span></div>
+<div class="kpi"><b id="kpiStamps">0</b><span class="muted">Scoop Club stamps</span></div></div>
+<div class="panel" style="margin-bottom:26px"><h3>Your stamp card — every 10th scoop free</h3>
+<div class="stamp-row" id="stampRow" style="margin:14px 0"></div><p class="muted small" id="stampNote"></p></div>
+<div class="grid g2" style="gap:36px;align-items:start">
+<div><h2 style="font-size:1.6rem">Order history</h2><div id="orderList"></div>
+<h2 style="font-size:1.6rem;margin-top:34px">Party bookings</h2><div class="panel" id="partyList"></div></div>
+<div><h2 style="font-size:1.6rem">Saved creations</h2><div class="panel" id="creationList"></div>
+<h2 style="font-size:1.6rem;margin-top:34px">Profile</h2>
+<form class="panel" id="profileForm" novalidate>
+<div class="field"><label for="pfName">Display name</label><input id="pfName"><p class="err" id="ePfName">Please enter your name.</p></div>
+<button class="btn small" type="submit">Save profile</button></form></div></div>
+<h2 style="font-size:1.6rem;margin-top:40px">Favourite flavours</h2>
+<div class="grid g4" id="favGrid" style="margin-top:18px"></div>
+</div></section>
+<script src="app.js"></script></body></html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checkout — ScoopStudio</title><meta name="description" content="ScoopStudio small-batch ice cream parlour — flavours, sundaes, shakes, pints and parties.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="checkout">
+
+<section class="block"><div class="wrap">
+<span class="eyebrow">Checkout</span><h1 style="font-size:clamp(2rem,4vw,3rem)">Almost scooping time</h1>
+<div id="checkoutMain"><div class="grid g2" style="gap:36px;align-items:start;margin-top:26px">
+<form class="panel" id="checkoutForm" novalidate><h2 style="font-size:1.5rem">Your details</h2>
+<div class="field"><label for="coName">Full name</label><input id="coName" autocomplete="name"><p class="err" id="eCoName">Please enter your name.</p></div>
+<div class="grid g2"><div class="field"><label for="coEmail">Email</label><input id="coEmail" type="email" autocomplete="email"><p class="err" id="eCoEmail">Valid email needed for your receipt.</p></div>
+<div class="field"><label for="coPhone">Phone</label><input id="coPhone" type="tel" autocomplete="tel"><p class="err" id="eCoPhone">Please enter a reachable phone number.</p></div></div>
+<h3 style="margin-top:8px">How are you getting it?</h3>
+<label class="row" style="margin-bottom:8px"><input type="radio" name="method" value="pickup" checked> Pickup — ready in 15 minutes, always free</label>
+<label class="row" style="margin-bottom:16px"><input type="radio" name="method" value="delivery"> Delivery — insulated box, free over $25 (else $3.95)</label>
+<div class="field" id="addrField" style="display:none"><label for="coAddr">Delivery address</label><input id="coAddr" autocomplete="street-address"><p class="err" id="eCoAddr">Please enter your full delivery address.</p></div>
+<div class="grid g2"><div class="field"><label for="coLoc">Parlour</label><select id="coLoc">
+<option>Old Town</option><option>Riverside</option><option>University</option><option>Market Hall</option></select></div>
+<div class="field"><label for="coDate">Date</label><input id="coDate" type="date"></div></div>
+<div class="field"><label for="coTime">Time</label><select id="coTime"></select></div>
+<div class="field"><label for="coNotes">Order notes (optional)</label><textarea id="coNotes" rows="2" placeholder="Allergies, extra napkins, FREE SCOOP redemption…"></textarea></div>
+<button class="btn" type="submit" style="width:100%">Place order</button>
+<p class="small muted" style="text-align:center;margin-top:12px">Pay at pickup or on delivery — card, cash or Scoop Club balance.</p></form>
+<div class="panel"><h2 style="font-size:1.5rem">Order summary</h2><div id="sumLines"></div>
+<div class="row" style="margin:18px 0"><input id="promoInput" placeholder="Promo code (try FIRSTSCOOP)" style="flex:1;padding:12px 14px;border:1.5px solid var(--border);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit">
+<button class="btn ghost" id="promoBtn" type="button">Apply</button></div>
+<div id="sumTotals"></div>
+<p class="small muted" style="margin-top:14px">Every item earns a Scoop Club stamp. Every 10th scoop is on us.</p></div>
+</div></div></div></section>
+<script src="app.js"></script></body></html>
