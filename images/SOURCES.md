@@ -1,0 +1,28 @@
+# Image sources
+
+All photographs are from Pexels under the Pexels License (free for personal and commercial use, attribution not required): https://www.pexels.com/license/
+
+- `1132348.jpg` — https://www.pexels.com/photo/1132348/ (downloaded from images.pexels.com)
+- `12018686.jpg` — https://www.pexels.com/photo/12018686/ (downloaded from images.pexels.com)
+- `1352245.jpg` — https://www.pexels.com/photo/1352245/ (downloaded from images.pexels.com)
+- `1352249.jpg` — https://www.pexels.com/photo/1352249/ (downloaded from images.pexels.com)
+- `1383787.jpg` — https://www.pexels.com/photo/1383787/ (downloaded from images.pexels.com)
+- `30648974.jpg` — https://www.pexels.com/photo/30648974/ (downloaded from images.pexels.com)
+- `325451.jpg` — https://www.pexels.com/photo/325451/ (downloaded from images.pexels.com)
+- `3625372.jpg` — https://www.pexels.com/photo/3625372/ (downloaded from images.pexels.com)
+- `4146877.jpg` — https://www.pexels.com/photo/4146877/ (downloaded from images.pexels.com)
+- `5060300.jpg` — https://www.pexels.com/photo/5060300/ (downloaded from images.pexels.com)
+- `5108030.jpg` — https://www.pexels.com/photo/5108030/ (downloaded from images.pexels.com)
+- `5108033.jpg` — https://www.pexels.com/photo/5108033/ (downloaded from images.pexels.com)
+- `6025810.jpg` — https://www.pexels.com/photo/6025810/ (downloaded from images.pexels.com)
+- `6200447.jpg` — https://www.pexels.com/photo/6200447/ (downloaded from images.pexels.com)
+- `6432364.jpg` — https://www.pexels.com/photo/6432364/ (downloaded from images.pexels.com)
+- `6463660.jpg` — https://www.pexels.com/photo/6463660/ (downloaded from images.pexels.com)
+- `6660135.jpg` — https://www.pexels.com/photo/6660135/ (downloaded from images.pexels.com)
+- `7761650.jpg` — https://www.pexels.com/photo/7761650/ (downloaded from images.pexels.com)
+- `7761791.jpg` — https://www.pexels.com/photo/7761791/ (downloaded from images.pexels.com)
+- `7761792.jpg` — https://www.pexels.com/photo/7761792/ (downloaded from images.pexels.com)
+- `8724096.jpg` — https://www.pexels.com/photo/8724096/ (downloaded from images.pexels.com)
+- `8850795.jpg` — https://www.pexels.com/photo/8850795/ (downloaded from images.pexels.com)
+- `9227761.jpg` — https://www.pexels.com/photo/9227761/ (downloaded from images.pexels.com)
+- `9227955.jpg` — https://www.pexels.com/photo/9227955/ (downloaded from images.pexels.com)
